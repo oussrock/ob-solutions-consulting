@@ -30,6 +30,13 @@ const en = {
     ],
     cardNote: "Examples of what we automate. Your first call is about finding yours.",
   },
+  clients: {
+    label: "Consulting engagements with",
+    names: ["Air Canada", "BRP", "Desjardins", "Industrielle Alliance"],
+    note: "Client names shown for reference only; no endorsement implied.",
+  },
+  person: { name: "Oussama Bousselsal, Ing.", role: "Founder & consultant · Montréal" },
+  testimonialsTitle: "What clients say",
   tools: { label: "Technologies I work with", items: ["Azure", "AWS", "Power BI", "Tableau", "Databricks", "MuleSoft", "Kubernetes", "Jira", "Microsoft 365", "Python"] },
   problems: {
     badge: "Sound familiar?",
@@ -194,6 +201,13 @@ const fr: typeof en = {
     ],
     cardNote: "Des exemples de ce qu'on automatise. Le premier appel sert à trouver les vôtres.",
   },
+  clients: {
+    label: "Mandats de consultation auprès de",
+    names: ["Air Canada", "BRP", "Desjardins", "Industrielle Alliance"],
+    note: "Noms de clients présentés à titre indicatif seulement; aucune approbation n'est sous-entendue.",
+  },
+  person: { name: "Oussama Bousselsal, ing.", role: "Fondateur et consultant · Montréal" },
+  testimonialsTitle: "Ce que disent les clients",
   tools: { label: "Technologies que je maîtrise", items: ["Azure", "AWS", "Power BI", "Tableau", "Databricks", "MuleSoft", "Kubernetes", "Jira", "Microsoft 365", "Python"] },
   problems: {
     badge: "Ça vous dit quelque chose?",

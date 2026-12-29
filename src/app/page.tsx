@@ -8,6 +8,10 @@ import ScrollReveal from "@/components/ScrollReveal";
 import StaggerChildren from "@/components/StaggerChildren";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import MeteorField from "@/components/MeteorField";
+import BookLink from "@/components/BookLink";
+import ClientStrip from "@/components/ClientStrip";
+import Headshot from "@/components/Headshot";
+import { TESTIMONIALS } from "@/lib/site";
 import { useLanguage } from "@/context/LanguageContext";
 
 // One icon per service, same order as content.services.items
@@ -23,7 +27,7 @@ const PROBLEM_ICONS = [Copy, FileSpreadsheet, MessageSquareText, HelpCircle];
 const WHY_ICONS = [ShieldCheck, Award, Cpu, Languages];
 
 export default function Home() {
-  const { c } = useLanguage();
+  const { c, lang } = useLanguage();
 
   return (
     <>
@@ -53,9 +57,9 @@ export default function Home() {
                 <p className="text-slate-300 text-lg sm:text-xl leading-relaxed mb-9 max-w-lg">{c.hero.sub}</p>
               </div>
               <div className="animate-fadeInUp flex flex-col sm:flex-row gap-4 mb-10" style={{ animationDelay: "240ms" }}>
-                <Link href="/contact" className="btn-primary px-7 py-3.5 text-base flex items-center justify-center gap-2 cursor-pointer">
+                <BookLink className="btn-primary px-7 py-3.5 text-base flex items-center justify-center gap-2 cursor-pointer">
                   <Phone size={18} /> {c.hero.cta1}
-                </Link>
+                </BookLink>
                 <Link
                   href="/services"
                   className="btn-outline px-7 py-3.5 text-base flex items-center justify-center gap-2 cursor-pointer"
@@ -101,6 +105,8 @@ export default function Home() {
         </div>
         <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent pointer-events-none" />
       </section>
+
+      <ClientStrip />
 
       {/* ─── TECHNOLOGIES (honest label: tools I use, not client logos) ── */}
       <section className="py-9 border-b border-slate-100 bg-white overflow-hidden">
@@ -245,6 +251,13 @@ export default function Home() {
                   </div>
                 ))}
               </div>
+              <div className="flex items-center gap-4 mb-6">
+                <Headshot size={60} />
+                <div>
+                  <div className="font-bold text-slate-900">{c.person.name}</div>
+                  <div className="text-slate-600 text-sm">{c.person.role}</div>
+                </div>
+              </div>
               <Link href="/about" className="btn-primary inline-flex items-center gap-2 px-6 py-3 text-sm cursor-pointer">
                 {c.why.cta} <ArrowRight size={16} />
               </Link>
@@ -269,6 +282,25 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {TESTIMONIALS.length > 0 && (
+        <section className="py-24 bg-white">
+          <div className="max-w-5xl mx-auto px-6">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 text-center mb-12">{c.testimonialsTitle}</h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              {TESTIMONIALS.map((q) => (
+                <figure key={q.name} className="card p-7 bg-white">
+                  <blockquote className="text-slate-700 leading-relaxed mb-4">“{q.quote[lang]}”</blockquote>
+                  <figcaption className="text-sm">
+                    <span className="font-bold text-slate-900">{q.name}</span>
+                    <span className="text-slate-600"> · {q.role[lang]}, {q.company}</span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ─── FAQ ── */}
       <section className="py-28 bg-white">
@@ -306,9 +338,9 @@ export default function Home() {
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">{c.cta.h2}</h2>
             <p className="text-slate-300 text-lg mb-9 max-w-xl mx-auto">{c.cta.sub}</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact" className="btn-primary px-8 py-4 text-base inline-flex items-center gap-2 justify-center cursor-pointer">
+              <BookLink className="btn-primary px-8 py-4 text-base inline-flex items-center gap-2 justify-center cursor-pointer">
                 <Phone size={18} /> {c.cta.btn1}
-              </Link>
+              </BookLink>
               <Link
                 href="/services"
                 className="px-8 py-4 text-base font-semibold text-white border border-white/25 rounded-xl hover:bg-white/10 transition-all duration-200 inline-flex items-center gap-2 justify-center cursor-pointer hover:-translate-y-0.5"

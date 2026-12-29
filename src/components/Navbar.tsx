@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { Menu, X, Zap } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import BookLink from "@/components/BookLink";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -61,10 +62,10 @@ export default function Navbar() {
             className="text-sm font-semibold px-3 py-1.5 rounded-full border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer">
             {lang === "en" ? "FR" : "EN"}
           </button>
-          <Link href="/contact"
+          <BookLink
             className="inline-flex items-center gap-2 btn-primary px-5 py-2.5 text-sm cursor-pointer">
             {c.nav.cta}
-          </Link>
+          </BookLink>
         </div>
 
         <button aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} className={`md:hidden p-2 -mr-2 cursor-pointer ${isDark ? "text-white" : "text-slate-700"}`} onClick={() => setOpen(!open)}>
@@ -84,10 +85,10 @@ export default function Navbar() {
               className="text-sm font-semibold px-3 py-1.5 rounded-full border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors cursor-pointer">
               {lang === "en" ? "FR" : "EN"}
             </button>
-            <Link href="/contact" onClick={() => setOpen(false)}
+            <BookLink onClick={() => setOpen(false)}
               className="btn-primary px-4 py-2.5 text-sm text-center cursor-pointer flex-1">
               {c.nav.cta}
-            </Link>
+            </BookLink>
           </div>
         </div>
       )}

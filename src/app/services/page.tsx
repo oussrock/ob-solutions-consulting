@@ -1,10 +1,10 @@
 "use client";
-import Link from "next/link";
 import { ArrowRight, Bot, BarChart3, Cloud, Workflow, GraduationCap, Sparkles, CheckCircle, Phone, TrendingUp } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
 import StaggerChildren from "@/components/StaggerChildren";
 import MeteorField from "@/components/MeteorField";
 import { useLanguage } from "@/context/LanguageContext";
+import BookLink from "@/components/BookLink";
 
 const ICONS = [
   { icon: Sparkles, tone: "bg-blue-50 text-blue-600" },
@@ -107,9 +107,9 @@ export default function ServicesPage() {
           <ScrollReveal>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">{p.ctaH2}</h2>
             <p className="text-slate-300 text-lg mb-9">{p.ctaSub}</p>
-            <Link href="/contact" className="btn-primary px-8 py-4 text-base inline-flex items-center gap-2 justify-center cursor-pointer">
+            <BookLink className="btn-primary px-8 py-4 text-base inline-flex items-center gap-2 justify-center cursor-pointer">
               <Phone size={18} /> {p.ctaBtn} <ArrowRight size={16} />
-            </Link>
+            </BookLink>
           </ScrollReveal>
         </div>
       </section>

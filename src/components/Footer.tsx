@@ -65,7 +65,7 @@ export default function Footer() {
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
           <span>© {new Date().getFullYear()} {t("footer.copyright")}</span>
           <div className="flex items-center gap-4">
-            <Link href="#" className="hover:text-white transition-colors">{t("footer.privacy")}</Link>
+            <Link href="/privacy" className="hover:text-white transition-colors">{t("footer.privacy")}</Link>
           </div>
         </div>
       </div>

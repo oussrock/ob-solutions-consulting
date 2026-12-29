@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
 import StaggerChildren from "@/components/StaggerChildren";
 import { Mail, Phone, MapPin, Clock, Send, CheckCircle, Zap, ExternalLink } from "lucide-react";
@@ -186,7 +187,7 @@ export default function ContactPage() {
                       <Send size={16} /> {loading ? t("contact.form.sending") : t("contact.form.submit")}
                     </button>
                     {error && <p className="text-sm text-red-500 text-center">{error}</p>}
-                    <p className="text-xs text-center text-slate-500">{t("contact.form.privacy")}</p>
+                    <p className="text-xs text-center text-slate-500">{t("contact.form.privacy")}{" "}<Link href="/privacy" className="underline hover:text-blue-700">{t("footer.privacy")}</Link></p>
                   </form>
                 )}
               </ScrollReveal>
