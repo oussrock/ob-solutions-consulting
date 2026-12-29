@@ -215,7 +215,7 @@ export default function Home() {
           <StaggerChildren className="grid md:grid-cols-2 lg:grid-cols-4 gap-6" staggerMs={110}>
             {c.process.steps.map((s, i) => (
               <div key={s.title} className="card p-7 group cursor-default relative overflow-hidden bg-white">
-                <div className="num-highlight text-5xl text-blue-100 group-hover:text-blue-200 transition-colors duration-300 mb-3">0{i + 1}</div>
+                <div className="num-highlight text-5xl text-blue-200 group-hover:text-blue-300 transition-colors duration-300 mb-3">0{i + 1}</div>
                 <h3 className="font-bold text-lg text-slate-900 mb-2">{s.title}</h3>
                 <p className="text-slate-600 text-sm leading-relaxed">{s.desc}</p>
               </div>

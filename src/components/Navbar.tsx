@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { Menu, X, Zap } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
@@ -9,6 +10,7 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [onDark, setOnDark] = useState(true);
   const { lang, setLang, t, c } = useLanguage();
+  const pathname = usePathname();
 
   useEffect(() => {
     const h = () => {
@@ -45,9 +47,10 @@ export default function Navbar() {
         <nav className="hidden md:flex items-center gap-8">
           {links.map((l) => (
             <Link key={l.href} href={l.href}
-              className={`text-sm font-medium transition-colors duration-200 hover:text-blue-600 relative group ${isDark ? "text-slate-300" : "text-slate-600"}`}>
+              aria-current={pathname === l.href ? "page" : undefined}
+              className={`text-sm font-medium transition-colors duration-200 hover:text-blue-600 relative group ${pathname === l.href ? (isDark ? "text-white" : "text-blue-700") : isDark ? "text-slate-300" : "text-slate-600"}`}>
               {l.label}
-              <span className="absolute -bottom-0.5 left-0 w-0 h-0.5 bg-blue-600 rounded-full transition-all duration-200 group-hover:w-full" />
+              <span className={`absolute -bottom-0.5 left-0 h-0.5 bg-blue-600 rounded-full transition-all duration-200 group-hover:w-full ${pathname === l.href ? "w-full" : "w-0"}`} />
             </Link>
           ))}
         </nav>
@@ -64,7 +67,7 @@ export default function Navbar() {
           </Link>
         </div>
 
-        <button className={`md:hidden cursor-pointer ${isDark ? "text-white" : "text-slate-700"}`} onClick={() => setOpen(!open)}>
+        <button aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} className={`md:hidden p-2 -mr-2 cursor-pointer ${isDark ? "text-white" : "text-slate-700"}`} onClick={() => setOpen(!open)}>
           {open ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
@@ -73,7 +76,7 @@ export default function Navbar() {
         <div className="md:hidden bg-white border-t border-slate-100 px-6 py-4 flex flex-col gap-4 shadow-lg">
           {links.map((l) => (
             <Link key={l.href} href={l.href} onClick={() => setOpen(false)}
-              className="text-slate-700 hover:text-blue-600 font-medium transition-colors">{l.label}</Link>
+              aria-current={pathname === l.href ? "page" : undefined} className={`py-2 font-medium transition-colors hover:text-blue-600 ${pathname === l.href ? "text-blue-700" : "text-slate-700"}`}>{l.label}</Link>
           ))}
           <div className="flex items-center gap-3">
             <button

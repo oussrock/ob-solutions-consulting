@@ -105,8 +105,8 @@ export const translations: Record<Lang, Record<string, string>> = {
 
     /* ── Contact – Hero ──────────────────────────────────────────── */
     "contact.hero.badge": "Get in Touch",
-    "contact.hero.h1a": "Let's Find Your",
-    "contact.hero.h1b": "First Quick Win",
+    "contact.hero.h1a": "Let's find your",
+    "contact.hero.h1b": "first quick win",
     "contact.hero.sub": "Tell me what slows your team down. I reply personally within one business day, with no jargon and no pressure.",
     /* ── Contact – Info cards ─────────────────────────────────────── */
     "contact.info.0.label": "Email",

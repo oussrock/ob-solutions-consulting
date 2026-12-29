@@ -6,7 +6,7 @@ import { useLanguage } from "@/context/LanguageContext";
 export default function Footer() {
   const { t, c } = useLanguage();
 
-  const serviceLinks = c.footer.services.map((label) => ({ href: "/services", label }));
+  const serviceLinks = c.footer.services.map((label, i) => ({ href: `/services#${c.services.items[i]?.key ?? ""}`, label }));
 
   const companyLinks = [
     { href: "/about",    labelKey: "footer.company.about" },
@@ -29,12 +29,12 @@ export default function Footer() {
             <p className="text-sm leading-relaxed mb-2 max-w-xs">
               {c.footer.tagline} <strong className="text-slate-300">Oussama Bousselsal, Ing.</strong>
             </p>
-            <p className="text-xs text-slate-500 mb-6 max-w-xs">
+            <p className="text-xs text-slate-400 mb-6 max-w-xs">
               {t("footer.credentials")}
             </p>
             <div className="space-y-2 text-sm">
-              <div className="flex items-center gap-2"><Mail size={14} className="text-blue-400" /> ouss.bousselsal@gmail.com</div>
-              <div className="flex items-center gap-2"><Phone size={14} className="text-blue-400" /> 819-580-0313</div>
+              <a href="mailto:ouss.bousselsal@gmail.com" className="flex items-center gap-2 hover:text-white"><Mail size={14} className="text-blue-400" /> ouss.bousselsal@gmail.com</a>
+              <a href="tel:+18195800313" className="flex items-center gap-2 hover:text-white"><Phone size={14} className="text-blue-400" /> 819-580-0313</a>
               <div className="flex items-center gap-2"><MapPin size={14} className="text-blue-400" /> Montréal, Québec, Canada</div>
             </div>
           </div>

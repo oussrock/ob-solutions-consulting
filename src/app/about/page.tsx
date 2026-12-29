@@ -27,7 +27,7 @@ const kpiValues = [
   { value: 25, suffix: "M+", prefix: "$" },
   { value: 10, suffix: "+",  prefix: "" },
   { value: 6,  suffix: "M+", prefix: "$" },
-  { value: 8,  suffix: "+",  prefix: "" },
+  { value: 3,  suffix: "",   prefix: "" },
 ];
 
 export default function AboutPage() {
@@ -163,7 +163,7 @@ export default function AboutPage() {
                 <div className="flex gap-8 mb-10">
                   <div className="relative flex-shrink-0 z-10">
                     <div className="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center text-white text-xs font-bold shadow-md shadow-blue-500/25">
-                      {e.period.slice(-4)}
+                      {e.period.match(/\d{4}/)?.[0]}
                     </div>
                   </div>
                   <div className="card p-6 flex-1 bg-white/90 backdrop-blur-sm">
