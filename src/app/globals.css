@@ -272,3 +272,6 @@ h1, h2, h3, h4, h5 {
     transition-duration: 0.01ms !important;
   }
 }
+
+h1, h2, h3 { text-wrap: balance; }
+

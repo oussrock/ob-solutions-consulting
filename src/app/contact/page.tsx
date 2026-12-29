@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
 import StaggerChildren from "@/components/StaggerChildren";
 import { Mail, Phone, MapPin, Clock, Send, CheckCircle, Zap, ExternalLink } from "lucide-react";
@@ -8,27 +9,22 @@ import AuroraBackground  from "@/components/AuroraBackground";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function ContactPage() {
-  const { t } = useLanguage();
+  const { t, lang, c } = useLanguage();
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const [form, setForm] = useState({ name:"", email:"", company:"", service:"", message:"" });
+  const [form, setForm] = useState({ name:"", email:"", company:"", service:"", message:"", website:"" });
 
   const info = [
-    { icon: Mail,    label: t("contact.info.0.label"), value: "ouss.bousselsal@gmail.com",   sub: t("contact.info.0.sub") },
-    { icon: Phone,   label: t("contact.info.1.label"), value: "819-580-0313",                sub: t("contact.info.1.sub") },
+    { icon: Mail,    label: t("contact.info.0.label"), value: "ouss.bousselsal@gmail.com", href: "mailto:ouss.bousselsal@gmail.com", sub: t("contact.info.0.sub") },
+    { icon: Phone,   label: t("contact.info.1.label"), value: "819-580-0313", href: "tel:+18195800313", sub: t("contact.info.1.sub") },
     { icon: MapPin,  label: t("contact.info.2.label"), value: "Montréal, Québec, Canada",    sub: t("contact.info.2.sub") },
-    { icon: Clock,   label: t("contact.info.3.label"), value: "Bilingual EN / FR",           sub: t("contact.info.3.sub") },
+    { icon: Clock,   label: t("contact.info.3.label"), value: lang === "fr" ? "Bilingue FR / EN" : "Bilingual EN / FR", sub: t("contact.info.3.sub") },
   ];
 
   const serviceOptions = [
-    { value: "AI & Data Strategy",            label: t("contact.svc.ai") },
-    { value: "Cloud Architecture",            label: t("contact.svc.cloud") },
-    { value: "IT Program Management",         label: t("contact.svc.itpm") },
-    { value: "Digital Transformation",        label: t("contact.svc.dt") },
-    { value: "Data & Analytics Platforms",    label: t("contact.svc.da") },
-    { value: "Trust, Safety & IT Governance", label: t("contact.svc.tsg") },
-    { value: "Other / Not Sure",              label: t("contact.svc.other") },
+    ...c.services.items.map((s) => ({ value: s.title, label: s.title })),
+    { value: "Other / Not sure", label: lang === "fr" ? "Autre / Pas certain" : "Other / Not sure" },
   ];
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -53,7 +49,7 @@ export default function ContactPage() {
   return (
     <>
       {/* ─── Hero ── */}
-      <section className="hero-bg relative pt-32 pb-28 overflow-hidden">
+      <section className="hero-bg relative pt-28 pb-16 overflow-hidden">
         <MeteorField />
         <div className="absolute inset-0 bg-gradient-to-br from-[#0F172A]/85 via-[#1E3A8A]/65 to-[#0F172A]/85 pointer-events-none" />
         <div className="absolute top-1/4 right-1/3 w-72 h-72 bg-blue-500/10 rounded-full blur-[80px] animate-drift pointer-events-none" />
@@ -91,14 +87,14 @@ export default function ContactPage() {
 
                 <StaggerChildren className="space-y-4" staggerMs={80}>
                   {info.map((i) => (
-                    <div key={i.label} className="card p-4 flex items-start gap-4 group cursor-default bg-white/85 backdrop-blur-sm">
+                    <div key={i.label} className="card p-4 flex items-start gap-4 group bg-white/85 backdrop-blur-sm">
                       <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300 icon-box">
                         <i.icon size={17} />
                       </div>
                       <div>
-                        <div className="text-xs text-slate-400 font-semibold uppercase tracking-wider mb-0.5">{i.label}</div>
-                        <div className="text-slate-800 font-semibold text-sm">{i.value}</div>
-                        <div className="text-slate-400 text-xs mt-0.5">{i.sub}</div>
+                        <div className="text-xs text-slate-500 font-semibold uppercase tracking-wider mb-0.5">{i.label}</div>
+                        {"href" in i && i.href ? <a href={i.href} className="text-slate-800 font-semibold text-sm hover:text-blue-700 underline-offset-2 hover:underline">{i.value}</a> : <div className="text-slate-800 font-semibold text-sm">{i.value}</div>}
+                        <div className="text-slate-500 text-xs mt-0.5">{i.sub}</div>
                       </div>
                     </div>
                   ))}
@@ -110,9 +106,9 @@ export default function ContactPage() {
                     <ExternalLink size={17} />
                   </div>
                   <div>
-                    <div className="text-xs text-slate-400 font-semibold uppercase tracking-wider mb-0.5">{t("contact.linkedin.label")}</div>
+                    <div className="text-xs text-slate-500 font-semibold uppercase tracking-wider mb-0.5">{t("contact.linkedin.label")}</div>
                     <div className="text-slate-800 font-semibold text-sm">Oussama Bousselsal</div>
-                    <div className="text-slate-400 text-xs mt-0.5">{t("contact.linkedin.sub")}</div>
+                    <div className="text-slate-500 text-xs mt-0.5">{t("contact.linkedin.sub")}</div>
                   </div>
                 </a>
 
@@ -130,7 +126,7 @@ export default function ContactPage() {
             </div>
 
             {/* Form */}
-            <div className="lg:col-span-3">
+            <div className="lg:col-span-3 order-first lg:order-none">
               <ScrollReveal direction="right" delay={100}>
                 {submitted ? (
                   <div className="card p-14 text-center bg-white/90 backdrop-blur-sm">
@@ -142,6 +138,7 @@ export default function ContactPage() {
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="card p-8 space-y-5 bg-white/90 backdrop-blur-sm">
+                    <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" value={form.website} onChange={e => setForm({...form, website: e.target.value})} className="absolute -left-[9999px] h-0 w-0 opacity-0" />
                     <h3 className="text-xl font-bold text-slate-900 mb-1">{t("contact.form.title")}</h3>
                     <p className="text-slate-500 text-sm mb-4">{t("contact.form.sub")}</p>
 
@@ -190,7 +187,7 @@ export default function ContactPage() {
                       <Send size={16} /> {loading ? t("contact.form.sending") : t("contact.form.submit")}
                     </button>
                     {error && <p className="text-sm text-red-500 text-center">{error}</p>}
-                    <p className="text-xs text-center text-slate-400">{t("contact.form.privacy")}</p>
+                    <p className="text-xs text-center text-slate-500">{t("contact.form.privacy")}{" "}<Link href="/privacy" className="underline hover:text-blue-700">{t("footer.privacy")}</Link></p>
                   </form>
                 )}
               </ScrollReveal>

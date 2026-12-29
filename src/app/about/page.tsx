@@ -3,11 +3,13 @@ import ScrollReveal from "@/components/ScrollReveal";
 import StaggerChildren from "@/components/StaggerChildren";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import { Award, CheckCircle, ArrowRight, Zap, Brain, Cpu, Shield, BarChart3, TrendingUp, Users } from "lucide-react";
-import Link from "next/link";
 import MeteorField from "@/components/MeteorField";
 import AuroraBackground   from "@/components/AuroraBackground";
 import DotMeshBackground  from "@/components/DotMeshBackground";
 import { useLanguage } from "@/context/LanguageContext";
+import BookLink from "@/components/BookLink";
+import ClientStrip from "@/components/ClientStrip";
+import Headshot from "@/components/Headshot";
 
 const competencyIcons = [Brain, Cpu, TrendingUp, BarChart3, Shield, Users];
 const competencyColors = [
@@ -27,7 +29,7 @@ const kpiValues = [
   { value: 25, suffix: "M+", prefix: "$" },
   { value: 10, suffix: "+",  prefix: "" },
   { value: 6,  suffix: "M+", prefix: "$" },
-  { value: 8,  suffix: "+",  prefix: "" },
+  { value: 3,  suffix: "",   prefix: "" },
 ];
 
 export default function AboutPage() {
@@ -100,9 +102,7 @@ export default function AboutPage() {
           <ScrollReveal>
             <div className="card p-10 bg-white/90 backdrop-blur-sm">
               <div className="flex items-start gap-6">
-                <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-blue-600 to-blue-800 text-white font-bold text-2xl flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/25">
-                  OB
-                </div>
+                <Headshot size={88} />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-1">Oussama Bousselsal, Ing.</h2>
                   <div className="flex flex-wrap gap-2 mb-4">
@@ -120,6 +120,8 @@ export default function AboutPage() {
           </ScrollReveal>
         </div>
       </section>
+
+      <ClientStrip />
 
       {/* ─── Competencies ── */}
       <section className="relative py-28 overflow-hidden" style={{background:"#F0F7FF"}}>
@@ -163,7 +165,7 @@ export default function AboutPage() {
                 <div className="flex gap-8 mb-10">
                   <div className="relative flex-shrink-0 z-10">
                     <div className="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center text-white text-xs font-bold shadow-md shadow-blue-500/25">
-                      {e.period.slice(-4)}
+                      {e.period.match(/\d{4}/)?.[0]}
                     </div>
                   </div>
                   <div className="card p-6 flex-1 bg-white/90 backdrop-blur-sm">
@@ -223,9 +225,9 @@ export default function AboutPage() {
           <ScrollReveal>
             <h2 className="text-4xl font-bold text-white mb-4">{t("about.cta.h2")}</h2>
             <p className="text-slate-300 mb-8 text-lg">{t("about.cta.sub")}</p>
-            <Link href="/contact" className="btn-primary px-8 py-4 text-base inline-flex items-center gap-2 cursor-pointer">
+            <BookLink className="btn-primary px-8 py-4 text-base inline-flex items-center gap-2 cursor-pointer">
               {t("about.cta.btn")} <ArrowRight size={18} />
-            </Link>
+            </BookLink>
           </ScrollReveal>
         </div>
       </section>
