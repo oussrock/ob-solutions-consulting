@@ -8,7 +8,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [onDark, setOnDark] = useState(true);
-  const { lang, setLang, t } = useLanguage();
+  const { lang, setLang, t, c } = useLanguage();
 
   useEffect(() => {
     const h = () => {
@@ -60,7 +60,7 @@ export default function Navbar() {
           </button>
           <Link href="/contact"
             className="inline-flex items-center gap-2 btn-primary px-5 py-2.5 text-sm cursor-pointer">
-            {t("nav.bookCall")}
+            {c.nav.cta}
           </Link>
         </div>
 
@@ -83,7 +83,7 @@ export default function Navbar() {
             </button>
             <Link href="/contact" onClick={() => setOpen(false)}
               className="btn-primary px-4 py-2.5 text-sm text-center cursor-pointer flex-1">
-              {t("nav.bookCall")}
+              {c.nav.cta}
             </Link>
           </div>
         </div>

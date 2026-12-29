@@ -4,16 +4,9 @@ import { Zap, Mail, Phone, MapPin } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function Footer() {
-  const { t } = useLanguage();
+  const { t, c } = useLanguage();
 
-  const serviceLinks = [
-    { href: "/services", labelKey: "footer.svc.ai" },
-    { href: "/services", labelKey: "footer.svc.cloud" },
-    { href: "/services", labelKey: "footer.svc.itpm" },
-    { href: "/services", labelKey: "footer.svc.dt" },
-    { href: "/services", labelKey: "footer.svc.da" },
-    { href: "/services", labelKey: "footer.svc.gov" },
-  ];
+  const serviceLinks = c.footer.services.map((label) => ({ href: "/services", label }));
 
   const companyLinks = [
     { href: "/about",    labelKey: "footer.company.about" },
@@ -34,7 +27,7 @@ export default function Footer() {
               <span className="font-bold text-white text-lg">OB <span className="text-blue-400">Solutions</span></span>
             </div>
             <p className="text-sm leading-relaxed mb-2 max-w-xs">
-              {t("footer.tagline")} <strong className="text-slate-300">Oussama Bousselsal, Ing.</strong>
+              {c.footer.tagline} <strong className="text-slate-300">Oussama Bousselsal, Ing.</strong>
             </p>
             <p className="text-xs text-slate-500 mb-6 max-w-xs">
               {t("footer.credentials")}
@@ -50,8 +43,8 @@ export default function Footer() {
             <h4 className="text-white font-semibold mb-4 text-sm">{t("footer.group.services")}</h4>
             <ul className="space-y-3">
               {serviceLinks.map((l) => (
-                <li key={l.labelKey}>
-                  <Link href={l.href} className="text-sm hover:text-white transition-colors duration-200">{t(l.labelKey)}</Link>
+                <li key={l.label}>
+                  <Link href={l.href} className="text-sm hover:text-white transition-colors duration-200">{l.label}</Link>
                 </li>
               ))}
             </ul>

@@ -8,11 +8,11 @@ import AuroraBackground  from "@/components/AuroraBackground";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function ContactPage() {
-  const { t } = useLanguage();
+  const { t, lang, c } = useLanguage();
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const [form, setForm] = useState({ name:"", email:"", company:"", service:"", message:"" });
+  const [form, setForm] = useState({ name:"", email:"", company:"", service:"", message:"", website:"" });
 
   const info = [
     { icon: Mail,    label: t("contact.info.0.label"), value: "ouss.bousselsal@gmail.com",   sub: t("contact.info.0.sub") },
@@ -22,13 +22,8 @@ export default function ContactPage() {
   ];
 
   const serviceOptions = [
-    { value: "AI & Data Strategy",            label: t("contact.svc.ai") },
-    { value: "Cloud Architecture",            label: t("contact.svc.cloud") },
-    { value: "IT Program Management",         label: t("contact.svc.itpm") },
-    { value: "Digital Transformation",        label: t("contact.svc.dt") },
-    { value: "Data & Analytics Platforms",    label: t("contact.svc.da") },
-    { value: "Trust, Safety & IT Governance", label: t("contact.svc.tsg") },
-    { value: "Other / Not Sure",              label: t("contact.svc.other") },
+    ...c.services.items.map((s) => ({ value: s.title, label: s.title })),
+    { value: "Other / Not sure", label: lang === "fr" ? "Autre / Pas certain" : "Other / Not sure" },
   ];
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -142,6 +137,7 @@ export default function ContactPage() {
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="card p-8 space-y-5 bg-white/90 backdrop-blur-sm">
+                    <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" value={form.website} onChange={e => setForm({...form, website: e.target.value})} className="absolute -left-[9999px] h-0 w-0 opacity-0" />
                     <h3 className="text-xl font-bold text-slate-900 mb-1">{t("contact.form.title")}</h3>
                     <p className="text-slate-500 text-sm mb-4">{t("contact.form.sub")}</p>
 

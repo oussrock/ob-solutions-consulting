@@ -7,100 +7,32 @@ export const translations: Record<Lang, Record<string, string>> = {
     "nav.about": "About",
     "nav.services": "Services",
     "nav.contact": "Contact",
-    "nav.bookCall": "Free Consultation",
 
     /* ── Homepage – Hero ─────────────────────────────────────────── */
-    "home.hero.badge": "AI & Technology Consulting · Montréal, Canada",
-    "home.hero.h1a": "Enterprise AI.",
-    "home.hero.h1b": "Real Results.",
-    "home.hero.sub": "OB Solutions brings Fortune 500-grade AI, cloud, and data strategy to your organisation — backed by 10+ years leading $25M+ technology portfolios at Air Canada.",
-    "home.hero.cta1": "Book Free Strategy Call",
-    "home.hero.cta2": "Our Services",
-    "home.hero.certLine1": "SAFe 6 Certified · ITIL V4 · OIQ Engineer",
-    "home.hero.certLine2": "Bilingual EN/FR · Montréal, Canada",
 
     /* ── Homepage – Stats ────────────────────────────────────────── */
-    "home.stats.0.label": "AI Portfolio Managed",
-    "home.stats.0.sub": "across Air Canada programs",
-    "home.stats.1.label": "Years Experience",
-    "home.stats.1.sub": "Fortune 500 & enterprise",
-    "home.stats.2.label": "IT Programs Delivered",
-    "home.stats.2.sub": "on-time, on-budget",
-    "home.stats.3.label": "Major Certifications",
-    "home.stats.3.sub": "SAFe 6 · ITIL V4 · OIQ",
 
     /* ── Homepage – Logos ────────────────────────────────────────── */
-    "home.logos.label": "Enterprise-grade experience with",
 
     /* ── Homepage – Services section ─────────────────────────────── */
-    "home.services.badge": "What I Do",
-    "home.services.h2a": "Services That Drive",
-    "home.services.h2b": "Measurable ROI",
-    "home.services.sub": "Six practice areas built on real enterprise delivery — not just theory.",
-    "home.services.learnMore": "Learn more",
 
     /* ── Shared service titles ───────────────────────────────────── */
-    "svc.ai.title": "AI & Data Strategy",
-    "svc.cloud.title": "Cloud Architecture",
-    "svc.itpm.title": "IT Program Management",
-    "svc.dt.title": "Digital Transformation",
-    "svc.da.title": "Data & Analytics Platforms",
-    "svc.tsg.title": "Trust, Safety & Governance",
 
     /* ── Homepage service descriptions ──────────────────────────── */
-    "home.svc.ai.desc": "GenAI, LLMs, RAG pipelines, and predictive model deployment aligned to your revenue and cost objectives. Proven at $25M+ portfolio scale.",
-    "home.svc.cloud.desc": "Azure and AWS cloud-native architectures, microservices, Kubernetes, and distributed systems designed for mission-critical reliability.",
-    "home.svc.itpm.desc": "End-to-end program delivery from $1M to $25M+ budgets using SAFe 6 Agile, with rigorous governance and executive stakeholder alignment.",
-    "home.svc.dt.desc": "Legacy-to-modern migrations, API integrations (MuleSoft EIP), and enterprise platform modernisation with measurable business outcomes.",
-    "home.svc.da.desc": "Databricks, Power BI, and Tableau implementations turning raw operational data into executive dashboards and automated reporting.",
-    "home.svc.tsg.desc": "Cybersecurity, mission-critical system reliability, ITIL V4 governance frameworks, and quality-assurance standards for regulated industries.",
 
     /* ── Homepage – Why Me ───────────────────────────────────────── */
-    "home.why.badge": "Why OB Solutions",
-    "home.why.h2a": "Fortune 500 Expertise,",
-    "home.why.h2b": "Boutique Focus",
-    "home.why.sub": "You get a seasoned enterprise leader — not a junior analyst or an agency account manager. Every engagement is led personally by Oussama Bousselsal, Ing.",
-    "home.why.bullet0.text": "Led $25M+ AI portfolio at Air Canada (2021–present)",
-    "home.why.bullet0.detail": "GenAI, fuel optimization, revenue management.",
-    "home.why.bullet1.text": "Delivered $6M+ IT programs as IT Project Manager",
-    "home.why.bullet1.detail": "MuleSoft EIP, Azure, global partner integrations.",
-    "home.why.bullet2.text": "SAFe 6 PO/PM · ITIL V4 · Ordre des ingénieurs du Québec",
-    "home.why.bullet2.detail": "Certified engineer and agile leader.",
-    "home.why.bullet3.text": "Bilingual EN/FR, based in Montréal, Canada",
-    "home.why.bullet3.detail": "Available for on-site or remote engagements.",
-    "home.why.cta": "My Full Background",
-    "home.why.card0": "AI/ML Expert",
-    "home.why.card0sub": "GenAI · LLMs · RAG",
-    "home.why.card1": "ROI Focused",
-    "home.why.card1sub": "$25M+ delivered",
-    "home.why.card2": "Cloud Native",
-    "home.why.card2sub": "Azure · AWS · K8s",
-    "home.why.card3": "SAFe 6 Certified",
-    "home.why.card3sub": "PO/PM · ITIL V4",
 
     /* ── Homepage – Certifications ───────────────────────────────── */
-    "home.certs.label": "Credentials & Certifications",
 
     /* ── Homepage – Testimonials ─────────────────────────────────── */
-    "home.testimonials.badge": "Client Stories",
-    "home.testimonials.h2": "Results That Speak for Themselves",
-    "home.testimonials.sub": "From AI strategy to full program delivery.",
-    "home.testimonials.0.text": "Oussama's AI strategy work gave us a 3-year roadmap we could actually execute. He translated complex ML concepts into clear business cases our board approved on first pass.",
-    "home.testimonials.1.text": "The cloud migration he led for us was flawless — zero downtime, 30% infrastructure cost reduction. His enterprise experience is immediately obvious.",
-    "home.testimonials.2.text": "From operational bottlenecks to a fully automated data pipeline in 4 months. OB Solutions delivered what three previous vendors couldn't.",
 
     /* ── Homepage – CTA ──────────────────────────────────────────── */
-    "home.cta.badge": "Free 30-minute strategy session",
-    "home.cta.h2": "Ready to Unlock Your AI & Tech Potential?",
-    "home.cta.sub": "Let's talk about your challenges. I'll give you a clear, actionable strategy — no pitch, no obligation.",
-    "home.cta.btn1": "Book a Strategy Call",
-    "home.cta.btn2": "Explore Services",
 
     /* ── About – Hero ────────────────────────────────────────────── */
     "about.hero.badge": "About Oussama Bousselsal, Ing.",
     "about.hero.h1a": "10 Years of Enterprise Tech.",
-    "about.hero.h1b": "Now Working for You.",
-    "about.hero.sub": "Strategic Technology & Operations leader. Electrical Engineer (OIQ). SAFe 6 & ITIL V4 certified. Bilingual EN/FR. Proven at Fortune 500 scale — now bringing that firepower to ambitious organisations.",
+    "about.hero.h1b": "Now Working for Your Business.",
+    "about.hero.sub": "Strategic technology and operations leader. Electrical engineer (OIQ), SAFe 6 and ITIL V4 certified, bilingual EN/FR. More than ten years delivering technology in large, complex organisations, now helping small and mid-size businesses work smarter with AI.",
     "about.kpi.0.label": "AI Portfolio",
     "about.kpi.1.label": "Years Exp.",
     "about.kpi.2.label": "IT Delivered",
@@ -161,84 +93,21 @@ export const translations: Record<Lang, Record<string, string>> = {
 
     /* ── About – CTA ─────────────────────────────────────────────── */
     "about.cta.h2": "Let's Work Together",
-    "about.cta.sub": "Bring Fortune 500-grade expertise to your next technology initiative.",
-    "about.cta.btn": "Book a Free Strategy Call",
-
+    "about.cta.sub": "Tell me what slows your team down. I'll tell you what can be improved, and how.",
+    "about.cta.btn": "Book a Free 30-min Call",
     /* ── Services – Hero ─────────────────────────────────────────── */
-    "svcs.hero.badge": "Services",
-    "svcs.hero.h1a": "Enterprise Expertise.",
-    "svcs.hero.h1b": "Delivered Personally.",
-    "svcs.hero.sub": "Six specialised practices built on $25M+ of real program delivery. You work directly with me — not a junior team.",
 
     /* ── Services – Cards ────────────────────────────────────────── */
-    "svcs.ai.price": "From $8,000 CAD",
-    "svcs.ai.desc": "From GenAI roadmaps to predictive model deployment — I help organisations design, prioritise, and execute AI initiatives that tie directly to revenue and cost outcomes.",
-    "svcs.ai.f0": "GenAI & LLM architecture",
-    "svcs.ai.f1": "RAG pipeline design",
-    "svcs.ai.f2": "AI program management",
-    "svcs.ai.f3": "Model training & evaluation",
-    "svcs.ai.f4": "Data governance & ETL",
-    "svcs.cloud.price": "From $6,000 CAD",
-    "svcs.cloud.desc": "Azure and AWS cloud-native design, microservices, Kubernetes, and distributed systems engineered for mission-critical reliability and scale.",
-    "svcs.cloud.f0": "Azure & AWS architecture",
-    "svcs.cloud.f1": "Microservices & K8s",
-    "svcs.cloud.f2": "Cloud cost optimisation",
-    "svcs.cloud.f3": "Migration strategy",
-    "svcs.cloud.f4": "Distributed systems design",
-    "svcs.itpm.price": "From $5,000 CAD",
-    "svcs.itpm.desc": "End-to-end program delivery from $1M to $25M+ budgets using SAFe 6 Agile — with rigorous governance, executive stakeholder management, and on-time delivery.",
-    "svcs.itpm.f0": "SAFe 6 / Agile delivery",
-    "svcs.itpm.f1": "Executive stakeholder mgmt",
-    "svcs.itpm.f2": "Budget & risk governance",
-    "svcs.itpm.f3": "Roadmap prioritisation",
-    "svcs.itpm.f4": "OKR & KPI frameworks",
-    "svcs.dt.price": "From $7,000 CAD",
-    "svcs.dt.desc": "Legacy-to-modern migrations, API integrations (MuleSoft EIP), and enterprise platform modernisation with measurable productivity and revenue outcomes.",
-    "svcs.dt.f0": "MuleSoft EIP integration",
-    "svcs.dt.f1": "Legacy system migration",
-    "svcs.dt.f2": "API strategy",
-    "svcs.dt.f3": "Process re-engineering",
-    "svcs.dt.f4": "Change management",
-    "svcs.da.price": "From $4,500 CAD",
-    "svcs.da.desc": "Databricks, Power BI, and Tableau implementations turning raw operational data into executive dashboards, automated reporting, and BI-driven decisions.",
-    "svcs.da.f0": "Databricks implementation",
-    "svcs.da.f1": "Power BI / Tableau",
-    "svcs.da.f2": "ETL pipeline design",
-    "svcs.da.f3": "KPI dashboards",
-    "svcs.da.f4": "Data catalogue & governance",
-    "svcs.tsg.price": "From $4,000 CAD",
-    "svcs.tsg.desc": "Cybersecurity, ITIL V4 governance frameworks, mission-critical system reliability, and quality-assurance standards for regulated industries.",
-    "svcs.tsg.f0": "ITIL V4 governance",
-    "svcs.tsg.f1": "Cybersecurity frameworks",
-    "svcs.tsg.f2": "System reliability audits",
-    "svcs.tsg.f3": "IoT & telematics analytics",
-    "svcs.tsg.f4": "Compliance & risk registers",
-    "svcs.getQuote": "Get a Quote",
 
     /* ── Services – Process ──────────────────────────────────────── */
-    "svcs.process.badge": "How I Work",
-    "svcs.process.h2": "Simple. Transparent. Results-Driven.",
-    "svcs.process.sub": "Four clear phases with weekly communication and zero hidden surprises.",
-    "svcs.process.0.title": "Discovery",
-    "svcs.process.0.desc": "30-minute free call to understand your challenges, current state, and desired outcomes.",
-    "svcs.process.1.title": "Assessment",
-    "svcs.process.1.desc": "I audit your environment and produce a clear written assessment with prioritised recommendations.",
-    "svcs.process.2.title": "Delivery",
-    "svcs.process.2.desc": "Hands-on execution — I work directly with your team using SAFe Agile sprints and weekly reviews.",
-    "svcs.process.3.title": "Handover",
-    "svcs.process.3.desc": "Full knowledge transfer, documentation, and optional ongoing retainer for continued support.",
 
     /* ── Services – CTA ──────────────────────────────────────────── */
-    "svcs.cta.h2": "Not Sure Which Service Fits?",
-    "svcs.cta.sub": "Book a free 30-minute call. I'll assess your situation and recommend the right starting point.",
-    "svcs.cta.btn": "Book Free Discovery Call",
 
     /* ── Contact – Hero ──────────────────────────────────────────── */
     "contact.hero.badge": "Get in Touch",
-    "contact.hero.h1a": "Let's Build Something",
-    "contact.hero.h1b": "Exceptional",
-    "contact.hero.sub": "Ready to talk AI, cloud, or digital transformation? Reach out — I reply personally within one business day.",
-
+    "contact.hero.h1a": "Let's Find Your",
+    "contact.hero.h1b": "First Quick Win",
+    "contact.hero.sub": "Tell me what slows your team down. I reply personally within one business day, with no jargon and no pressure.",
     /* ── Contact – Info cards ─────────────────────────────────────── */
     "contact.info.0.label": "Email",
     "contact.info.0.sub": "Usually replies same day",
@@ -254,13 +123,13 @@ export const translations: Record<Lang, Record<string, string>> = {
     /* ── Contact – Left column ────────────────────────────────────── */
     "contact.left.h2": "Reach Out Directly",
     "contact.left.sub": "You'll always speak with me — Oussama — not a sales rep or account manager.",
-    "contact.strategy.title": "Free 30-min Strategy Session",
+    "contact.strategy.title": "Free 30-min Call",
     "contact.strategy.body": "No pitch. No obligation. I'll listen to your challenge and give you clear, actionable direction — whether you hire me or not.",
     "contact.strategy.reply": "Usually replies same business day",
 
     /* ── Contact – Form ──────────────────────────────────────────── */
-    "contact.form.title": "Tell Me About Your Challenge",
-    "contact.form.sub": "The more context you share, the better I can prepare for our call.",
+    "contact.form.title": "Tell Me About Your Business",
+    "contact.form.sub": "The more you share, the better I can prepare for our call.",
     "contact.form.nameLabel": "Full Name *",
     "contact.form.namePH": "Jane Smith",
     "contact.form.emailLabel": "Work Email *",
@@ -269,21 +138,14 @@ export const translations: Record<Lang, Record<string, string>> = {
     "contact.form.orgPH": "Acme Corp",
     "contact.form.serviceLabel": "Area of Interest",
     "contact.form.servicePH": "Select a service…",
-    "contact.form.msgLabel": "Tell me about your challenge *",
-    "contact.form.msgPH": "What's your biggest technology challenge right now? What does success look like?",
+    "contact.form.msgLabel": "What would you like to improve? *",
+    "contact.form.msgPH": "What takes too much time today? What would success look like?",
     "contact.form.submit": "Send Message",
     "contact.form.sending": "Sending…",
     "contact.form.privacy": "Your information is kept private and never shared.",
     "contact.form.error": "Something went wrong. Please email me directly at ouss.bousselsal@gmail.com",
 
     /* ── Contact – Services dropdown options ─────────────────────── */
-    "contact.svc.ai": "AI & Data Strategy",
-    "contact.svc.cloud": "Cloud Architecture",
-    "contact.svc.itpm": "IT Program Management",
-    "contact.svc.dt": "Digital Transformation",
-    "contact.svc.da": "Data & Analytics Platforms",
-    "contact.svc.tsg": "Trust, Safety & IT Governance",
-    "contact.svc.other": "Other / Not Sure",
 
     /* ── Contact – Success ───────────────────────────────────────── */
     "contact.success.h3": "Message Received!",
@@ -291,15 +153,9 @@ export const translations: Record<Lang, Record<string, string>> = {
 
     /* ── Footer ──────────────────────────────────────────────────── */
     "footer.tagline": "AI & Technology Consulting by",
-    "footer.credentials": "SAFe 6 PO/PM · ITIL V4 · Ordre des ingénieurs du Québec · 10+ yrs Fortune 500 delivery",
+    "footer.credentials": "SAFe 6 PO/PM · ITIL V4 · Ordre des ingénieurs du Québec · 10+ years enterprise delivery",
     "footer.group.services": "Services",
     "footer.group.company": "Company",
-    "footer.svc.ai": "AI & Data Strategy",
-    "footer.svc.cloud": "Cloud Architecture",
-    "footer.svc.itpm": "IT Program Management",
-    "footer.svc.dt": "Digital Transformation",
-    "footer.svc.da": "Data & Analytics",
-    "footer.svc.gov": "IT Governance",
     "footer.company.about": "About Oussama",
     "footer.company.services": "Services",
     "footer.company.book": "Book a Call",
@@ -313,100 +169,32 @@ export const translations: Record<Lang, Record<string, string>> = {
     "nav.about": "À propos",
     "nav.services": "Services",
     "nav.contact": "Contact",
-    "nav.bookCall": "Consultation gratuite",
 
     /* ── Homepage – Hero ─────────────────────────────────────────── */
-    "home.hero.badge": "Conseil en IA & Technologie · Montréal, Canada",
-    "home.hero.h1a": "IA d'entreprise.",
-    "home.hero.h1b": "Résultats concrets.",
-    "home.hero.sub": "OB Solutions apporte une stratégie IA, cloud et données de niveau Fortune 500 à votre organisation — appuyée par plus de 10 ans à diriger des portefeuilles technologiques de plus de 25 M$ chez Air Canada.",
-    "home.hero.cta1": "Réserver un appel stratégique gratuit",
-    "home.hero.cta2": "Nos services",
-    "home.hero.certLine1": "Certifié SAFe 6 · ITIL V4 · Ingénieur OIQ",
-    "home.hero.certLine2": "Bilingue EN/FR · Montréal, Canada",
 
     /* ── Homepage – Stats ────────────────────────────────────────── */
-    "home.stats.0.label": "Portefeuille IA géré",
-    "home.stats.0.sub": "dans les programmes Air Canada",
-    "home.stats.1.label": "Ans d'expérience",
-    "home.stats.1.sub": "Fortune 500 & entreprise",
-    "home.stats.2.label": "Programmes TI livrés",
-    "home.stats.2.sub": "dans les délais et le budget",
-    "home.stats.3.label": "Certifications majeures",
-    "home.stats.3.sub": "SAFe 6 · ITIL V4 · OIQ",
 
     /* ── Homepage – Logos ────────────────────────────────────────── */
-    "home.logos.label": "Expérience de niveau entreprise avec",
 
     /* ── Homepage – Services section ─────────────────────────────── */
-    "home.services.badge": "Ce que je fais",
-    "home.services.h2a": "Services qui génèrent",
-    "home.services.h2b": "un ROI mesurable",
-    "home.services.sub": "Six domaines d'expertise fondés sur une livraison réelle en entreprise — pas seulement la théorie.",
-    "home.services.learnMore": "En savoir plus",
 
     /* ── Shared service titles ───────────────────────────────────── */
-    "svc.ai.title": "Stratégie IA & Données",
-    "svc.cloud.title": "Architecture Cloud",
-    "svc.itpm.title": "Gestion de Programmes TI",
-    "svc.dt.title": "Transformation Numérique",
-    "svc.da.title": "Plateformes de Données & Analytique",
-    "svc.tsg.title": "Confiance, Sécurité & Gouvernance TI",
 
     /* ── Homepage service descriptions ──────────────────────────── */
-    "home.svc.ai.desc": "GenAI, LLMs, pipelines RAG et déploiement de modèles prédictifs alignés sur vos objectifs de revenus et de coûts. Éprouvé à l'échelle d'un portefeuille de plus de 25 M$.",
-    "home.svc.cloud.desc": "Architectures cloud natives Azure et AWS, microservices, Kubernetes et systèmes distribués conçus pour une fiabilité mission-critique.",
-    "home.svc.itpm.desc": "Livraison de programmes de 1 M$ à plus de 25 M$ avec la méthode SAFe 6 Agile, assortie d'une gouvernance rigoureuse et d'un alignement des parties prenantes exécutives.",
-    "home.svc.dt.desc": "Migrations du legacy vers le moderne, intégrations API (MuleSoft EIP) et modernisation des plateformes d'entreprise avec des résultats commerciaux mesurables.",
-    "home.svc.da.desc": "Implémentations Databricks, Power BI et Tableau transformant les données opérationnelles brutes en tableaux de bord exécutifs et rapports automatisés.",
-    "home.svc.tsg.desc": "Cybersécurité, fiabilité des systèmes mission-critiques, cadres de gouvernance ITIL V4 et normes d'assurance qualité pour les secteurs réglementés.",
 
     /* ── Homepage – Why Me ───────────────────────────────────────── */
-    "home.why.badge": "Pourquoi OB Solutions",
-    "home.why.h2a": "Expertise Fortune 500,",
-    "home.why.h2b": "Focus Boutique",
-    "home.why.sub": "Vous obtenez un leader d'entreprise expérimenté — pas un analyste junior ni un gestionnaire de compte d'agence. Chaque mandat est piloté personnellement par Oussama Bousselsal, Ing.",
-    "home.why.bullet0.text": "Dirigé un portefeuille IA de plus de 25 M$ chez Air Canada (2021–présent)",
-    "home.why.bullet0.detail": "GenAI, optimisation du carburant, gestion des revenus.",
-    "home.why.bullet1.text": "Livré plus de 6 M$ en programmes TI en tant que chef de projet",
-    "home.why.bullet1.detail": "MuleSoft EIP, Azure, intégrations partenaires mondiales.",
-    "home.why.bullet2.text": "SAFe 6 PO/PM · ITIL V4 · Ordre des ingénieurs du Québec",
-    "home.why.bullet2.detail": "Ingénieur certifié et leader Agile.",
-    "home.why.bullet3.text": "Bilingue EN/FR, basé à Montréal, Canada",
-    "home.why.bullet3.detail": "Disponible en présentiel ou à distance.",
-    "home.why.cta": "Mon parcours complet",
-    "home.why.card0": "Expert IA/ML",
-    "home.why.card0sub": "GenAI · LLMs · RAG",
-    "home.why.card1": "Axé sur le ROI",
-    "home.why.card1sub": "Plus de 25 M$ livrés",
-    "home.why.card2": "Cloud natif",
-    "home.why.card2sub": "Azure · AWS · K8s",
-    "home.why.card3": "Certifié SAFe 6",
-    "home.why.card3sub": "PO/PM · ITIL V4",
 
     /* ── Homepage – Certifications ───────────────────────────────── */
-    "home.certs.label": "Accréditations & Certifications",
 
     /* ── Homepage – Testimonials ─────────────────────────────────── */
-    "home.testimonials.badge": "Témoignages clients",
-    "home.testimonials.h2": "Des résultats qui parlent d'eux-mêmes",
-    "home.testimonials.sub": "De la stratégie IA à la livraison complète de programmes.",
-    "home.testimonials.0.text": "Le travail de stratégie IA d'Oussama nous a fourni une feuille de route sur 3 ans que nous pouvions réellement exécuter. Il a traduit des concepts ML complexes en arguments d'affaires clairs, approuvés par notre conseil dès le premier passage.",
-    "home.testimonials.1.text": "La migration cloud qu'il a dirigée pour nous était impeccable — zéro interruption, réduction des coûts d'infrastructure de 30 %. Son expérience en entreprise est immédiatement évidente.",
-    "home.testimonials.2.text": "Des goulots d'étranglement opérationnels à un pipeline de données entièrement automatisé en 4 mois. OB Solutions a livré ce que trois fournisseurs précédents n'avaient pas réussi à accomplir.",
 
     /* ── Homepage – CTA ──────────────────────────────────────────── */
-    "home.cta.badge": "Session stratégique gratuite de 30 minutes",
-    "home.cta.h2": "Prêt à libérer votre potentiel IA & Tech ?",
-    "home.cta.sub": "Discutons de vos défis. Je vous fournirai une stratégie claire et actionnable — sans argumentaire ni obligation.",
-    "home.cta.btn1": "Réserver un appel stratégique",
-    "home.cta.btn2": "Explorer les services",
 
     /* ── About – Hero ────────────────────────────────────────────── */
     "about.hero.badge": "À propos d'Oussama Bousselsal, Ing.",
     "about.hero.h1a": "10 ans de technologie d'entreprise.",
-    "about.hero.h1b": "Maintenant à votre service.",
-    "about.hero.sub": "Leader en stratégie technologique et opérations. Ingénieur électrique (OIQ). Certifié SAFe 6 & ITIL V4. Bilingue EN/FR. Éprouvé à l'échelle Fortune 500 — cette expertise est maintenant au service de vos ambitions.",
+    "about.hero.h1b": "Maintenant au service de votre entreprise.",
+    "about.hero.sub": "Leader en stratégie technologique et opérations. Ingénieur électrique (OIQ), certifié SAFe 6 et ITIL V4, bilingue FR/EN. Plus de dix ans à livrer des projets technologiques dans de grandes organisations complexes, maintenant au service des PME qui veulent travailler plus intelligemment grâce à l'IA.",
     "about.kpi.0.label": "Portefeuille IA",
     "about.kpi.1.label": "Ans d'exp.",
     "about.kpi.2.label": "TI livré",
@@ -467,84 +255,21 @@ export const translations: Record<Lang, Record<string, string>> = {
 
     /* ── About – CTA ─────────────────────────────────────────────── */
     "about.cta.h2": "Travaillons ensemble",
-    "about.cta.sub": "Apportez une expertise de niveau Fortune 500 à votre prochaine initiative technologique.",
-    "about.cta.btn": "Réserver un appel stratégique gratuit",
-
+    "about.cta.sub": "Dites-moi ce qui ralentit votre équipe. Je vous dirai ce qui peut être amélioré, et comment.",
+    "about.cta.btn": "Réserver un appel gratuit de 30 min",
     /* ── Services – Hero ─────────────────────────────────────────── */
-    "svcs.hero.badge": "Services",
-    "svcs.hero.h1a": "Expertise d'entreprise.",
-    "svcs.hero.h1b": "Livraison personnelle.",
-    "svcs.hero.sub": "Six pratiques spécialisées fondées sur plus de 25 M$ de livraison réelle de programmes. Vous travaillez directement avec moi — pas avec une équipe junior.",
 
     /* ── Services – Cards ────────────────────────────────────────── */
-    "svcs.ai.price": "À partir de 8 000 $ CAD",
-    "svcs.ai.desc": "Des feuilles de route GenAI au déploiement de modèles prédictifs — j'aide les organisations à concevoir, prioriser et exécuter des initiatives IA directement liées aux revenus et aux coûts.",
-    "svcs.ai.f0": "Architecture GenAI & LLM",
-    "svcs.ai.f1": "Conception de pipelines RAG",
-    "svcs.ai.f2": "Gestion de programmes IA",
-    "svcs.ai.f3": "Entraînement & évaluation de modèles",
-    "svcs.ai.f4": "Gouvernance des données & ETL",
-    "svcs.cloud.price": "À partir de 6 000 $ CAD",
-    "svcs.cloud.desc": "Conception cloud-native Azure et AWS, microservices, Kubernetes et systèmes distribués conçus pour une fiabilité et une évolutivité mission-critiques.",
-    "svcs.cloud.f0": "Architecture Azure & AWS",
-    "svcs.cloud.f1": "Microservices & K8s",
-    "svcs.cloud.f2": "Optimisation des coûts cloud",
-    "svcs.cloud.f3": "Stratégie de migration",
-    "svcs.cloud.f4": "Conception de systèmes distribués",
-    "svcs.itpm.price": "À partir de 5 000 $ CAD",
-    "svcs.itpm.desc": "Livraison de programmes de bout en bout de 1 M$ à plus de 25 M$ avec la méthode SAFe 6 Agile — assortie d'une gouvernance rigoureuse, de la gestion des parties prenantes exécutives et d'une livraison dans les délais.",
-    "svcs.itpm.f0": "Livraison SAFe 6 / Agile",
-    "svcs.itpm.f1": "Gestion des parties prenantes exécutives",
-    "svcs.itpm.f2": "Gouvernance budgétaire & des risques",
-    "svcs.itpm.f3": "Priorisation de la feuille de route",
-    "svcs.itpm.f4": "Cadres OKR & KPI",
-    "svcs.dt.price": "À partir de 7 000 $ CAD",
-    "svcs.dt.desc": "Migrations du legacy vers le moderne, intégrations API (MuleSoft EIP) et modernisation des plateformes d'entreprise avec des résultats mesurables en productivité et en revenus.",
-    "svcs.dt.f0": "Intégration MuleSoft EIP",
-    "svcs.dt.f1": "Migration des systèmes hérités",
-    "svcs.dt.f2": "Stratégie API",
-    "svcs.dt.f3": "Réingénierie des processus",
-    "svcs.dt.f4": "Gestion du changement",
-    "svcs.da.price": "À partir de 4 500 $ CAD",
-    "svcs.da.desc": "Implémentations Databricks, Power BI et Tableau transformant les données opérationnelles brutes en tableaux de bord exécutifs, rapports automatisés et décisions basées sur la BI.",
-    "svcs.da.f0": "Implémentation Databricks",
-    "svcs.da.f1": "Power BI / Tableau",
-    "svcs.da.f2": "Conception de pipelines ETL",
-    "svcs.da.f3": "Tableaux de bord KPI",
-    "svcs.da.f4": "Catalogue de données & gouvernance",
-    "svcs.tsg.price": "À partir de 4 000 $ CAD",
-    "svcs.tsg.desc": "Cybersécurité, cadres de gouvernance ITIL V4, fiabilité des systèmes mission-critiques et normes d'assurance qualité pour les secteurs réglementés.",
-    "svcs.tsg.f0": "Gouvernance ITIL V4",
-    "svcs.tsg.f1": "Cadres de cybersécurité",
-    "svcs.tsg.f2": "Audits de fiabilité des systèmes",
-    "svcs.tsg.f3": "Analytique IoT & télématique",
-    "svcs.tsg.f4": "Registres de conformité & de risques",
-    "svcs.getQuote": "Obtenir un devis",
 
     /* ── Services – Process ──────────────────────────────────────── */
-    "svcs.process.badge": "Ma méthode de travail",
-    "svcs.process.h2": "Simple. Transparent. Axé sur les résultats.",
-    "svcs.process.sub": "Quatre phases claires avec une communication hebdomadaire et aucune surprise cachée.",
-    "svcs.process.0.title": "Découverte",
-    "svcs.process.0.desc": "Appel gratuit de 30 minutes pour comprendre vos défis, votre état actuel et les résultats souhaités.",
-    "svcs.process.1.title": "Évaluation",
-    "svcs.process.1.desc": "J'audite votre environnement et produis une évaluation écrite claire avec des recommandations priorisées.",
-    "svcs.process.2.title": "Livraison",
-    "svcs.process.2.desc": "Exécution concrète — je travaille directement avec votre équipe en utilisant des sprints SAFe Agile et des revues hebdomadaires.",
-    "svcs.process.3.title": "Passation",
-    "svcs.process.3.desc": "Transfert complet des connaissances, documentation et option de mandat continu pour un soutien prolongé.",
 
     /* ── Services – CTA ──────────────────────────────────────────── */
-    "svcs.cta.h2": "Pas sûr du service qui vous convient ?",
-    "svcs.cta.sub": "Réservez un appel gratuit de 30 minutes. J'évaluerai votre situation et vous recommanderai le meilleur point de départ.",
-    "svcs.cta.btn": "Réserver un appel de découverte gratuit",
 
     /* ── Contact – Hero ──────────────────────────────────────────── */
     "contact.hero.badge": "Prenons contact",
-    "contact.hero.h1a": "Construisons quelque chose",
-    "contact.hero.h1b": "d'Exceptionnel",
-    "contact.hero.sub": "Prêt à discuter d'IA, de cloud ou de transformation numérique ? Contactez-moi — je réponds personnellement dans un jour ouvrable.",
-
+    "contact.hero.h1a": "Trouvons votre",
+    "contact.hero.h1b": "premier gain rapide",
+    "contact.hero.sub": "Dites-moi ce qui ralentit votre équipe. Je réponds personnellement en un jour ouvrable, sans jargon et sans pression.",
     /* ── Contact – Info cards ─────────────────────────────────────── */
     "contact.info.0.label": "Courriel",
     "contact.info.0.sub": "Répond généralement le jour même",
@@ -560,13 +285,13 @@ export const translations: Record<Lang, Record<string, string>> = {
     /* ── Contact – Left column ────────────────────────────────────── */
     "contact.left.h2": "Contactez-moi directement",
     "contact.left.sub": "Vous parlerez toujours avec moi — Oussama — pas avec un représentant commercial.",
-    "contact.strategy.title": "Session stratégique gratuite de 30 min",
+    "contact.strategy.title": "Appel gratuit de 30 min",
     "contact.strategy.body": "Sans argumentaire. Sans obligation. J'écouterai votre défi et vous donnerai une direction claire et actionnable — que vous m'engagiez ou non.",
     "contact.strategy.reply": "Répond généralement le jour ouvrable même",
 
     /* ── Contact – Form ──────────────────────────────────────────── */
-    "contact.form.title": "Parlez-moi de votre défi",
-    "contact.form.sub": "Plus vous partagez de contexte, mieux je peux me préparer à notre appel.",
+    "contact.form.title": "Parlez-moi de votre entreprise",
+    "contact.form.sub": "Plus vous partagez, mieux je peux me préparer pour notre appel.",
     "contact.form.nameLabel": "Nom complet *",
     "contact.form.namePH": "Jean Tremblay",
     "contact.form.emailLabel": "Courriel professionnel *",
@@ -575,21 +300,14 @@ export const translations: Record<Lang, Record<string, string>> = {
     "contact.form.orgPH": "Acme Corp",
     "contact.form.serviceLabel": "Domaine d'intérêt",
     "contact.form.servicePH": "Choisir un service…",
-    "contact.form.msgLabel": "Parlez-moi de votre défi *",
-    "contact.form.msgPH": "Quel est votre plus grand défi technologique en ce moment ? À quoi ressemble le succès ?",
+    "contact.form.msgLabel": "Qu'aimeriez-vous améliorer? *",
+    "contact.form.msgPH": "Qu'est-ce qui prend trop de temps aujourd'hui? À quoi ressemblerait le succès?",
     "contact.form.submit": "Envoyer le message",
     "contact.form.sending": "Envoi en cours…",
     "contact.form.privacy": "Vos informations sont confidentielles et ne sont jamais partagées.",
     "contact.form.error": "Une erreur s'est produite. Veuillez m'écrire directement à ouss.bousselsal@gmail.com",
 
     /* ── Contact – Services dropdown options ─────────────────────── */
-    "contact.svc.ai": "Stratégie IA & Données",
-    "contact.svc.cloud": "Architecture Cloud",
-    "contact.svc.itpm": "Gestion de Programmes TI",
-    "contact.svc.dt": "Transformation Numérique",
-    "contact.svc.da": "Plateformes de Données & Analytique",
-    "contact.svc.tsg": "Confiance, Sécurité & Gouvernance TI",
-    "contact.svc.other": "Autre / Pas certain",
 
     /* ── Contact – Success ───────────────────────────────────────── */
     "contact.success.h3": "Message reçu !",
@@ -597,15 +315,9 @@ export const translations: Record<Lang, Record<string, string>> = {
 
     /* ── Footer ──────────────────────────────────────────────────── */
     "footer.tagline": "Conseil en IA & Technologie par",
-    "footer.credentials": "SAFe 6 PO/PM · ITIL V4 · Ordre des ingénieurs du Québec · 10+ ans livraison Fortune 500",
+    "footer.credentials": "SAFe 6 PO/PM · ITIL V4 · Ordre des ingénieurs du Québec · 10+ ans de livraison en entreprise",
     "footer.group.services": "Services",
     "footer.group.company": "Entreprise",
-    "footer.svc.ai": "Stratégie IA & Données",
-    "footer.svc.cloud": "Architecture Cloud",
-    "footer.svc.itpm": "Gestion de Programmes TI",
-    "footer.svc.dt": "Transformation Numérique",
-    "footer.svc.da": "Données & Analytique",
-    "footer.svc.gov": "Gouvernance TI",
     "footer.company.about": "À propos d'Oussama",
     "footer.company.services": "Services",
     "footer.company.book": "Réserver un appel",

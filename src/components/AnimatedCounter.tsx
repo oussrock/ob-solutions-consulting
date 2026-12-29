@@ -17,6 +17,7 @@ export default function AnimatedCounter({ to, from = 0, suffix = "", className =
 
   useEffect(() => {
     if (typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- reduced-motion: show final value immediately
       setCount(to); return;
     }
     const el = ref.current; if (!el) return;
